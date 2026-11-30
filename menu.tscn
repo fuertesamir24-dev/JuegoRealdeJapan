@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://comchhhgbem2k"]
+
+[ext_resource type="Script" uid="uid://bq74aufrtc0ds" path="res://menu.gd" id="1_ouk20"]
+[ext_resource type="Texture2D" uid="uid://ytmbb7q5pmre" path="res://Images/images1.png" id="2_mae5d"]
+
+[node name="Menu" type="Control" unique_id=1631077275]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ouk20")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1503296013]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.17094648, 0.37650278, 0.2295452, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=93851032]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_mae5d")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=843644702]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -102.0
+offset_top = -36.0
+offset_right = 102.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 11
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=596034389]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "PLAY"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1993432955]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "SETTINGS"
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=373253491]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "EXIT"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]

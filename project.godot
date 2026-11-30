@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="JuegoRealdeJapan"
-run/main_scene="uid://cyfgkajmmqrtw"
+run/main_scene="uid://comchhhgbem2k"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
